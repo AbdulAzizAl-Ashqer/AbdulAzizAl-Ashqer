@@ -19,7 +19,7 @@
 
 | Project | Description | Status |
 |---|---|---|
-| **Zikra (ذِكرى)** | A Muslim companion app: Quran, adhkar and prayer times. | ✅ Published on Google Play |
+| **[Zikra (ذِكرى)](https://github.com/AbdulAzizAl-Ashqer/zikra-app)** | A Muslim companion app: Quran, adhkar and prayer times. | ✅ [Published on Google Play](https://play.google.com/store/apps/details?id=com.abdulaziz.zikra) |
 | **Delivery App for Gaza** *(Graduation Project)* | Makes ordering and delivery easier for people in Gaza, where transport and roads are very difficult. | 🔨 In progress |
 
 ## 🛠️ Tech Stack
