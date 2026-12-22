@@ -19,8 +19,8 @@
 
 | Project | Description | Status |
 |---|---|---|
-| **[Zikra (ذِكرى)](https://github.com/AbdulAzizAl-Ashqer/zikra-app)** | A Muslim companion app: Quran, adhkar and prayer times. | [Live on Google Play](https://play.google.com/store/apps/details?id=com.abdulaziz.zikra) |
-| **[Souq (سوق)](https://github.com/AbdulAzizAl-Ashqer/souq)** | Full-stack Arabic e-commerce app: cart, Stripe Checkout, live order tracking and an admin dashboard. Flutter + Supabase (RLS, Edge Functions, Realtime). | Complete (test mode) |
+| **[Zikra (ذِكرى)](https://github.com/AbdulAzizAl-Ashqer/zikra-app)** | A Muslim companion app: Quran, adhkar and prayer times. | Live on [Google Play](https://play.google.com/store/apps/details?id=com.abdulaziz.zikra) and the [App Store](https://apps.apple.com/app/id6831252920) |
+| **[Souq (سوق)](https://github.com/AbdulAzizAl-Ashqer/souq)** | Full-stack Arabic e-commerce app: cart, Stripe Checkout, live order tracking and an admin dashboard. Flutter + Supabase (RLS, Edge Functions, Realtime). | [Live demo](https://abdulazizal-ashqer.github.io/souq/) (Stripe test mode) |
 | **Delivery App for Gaza** *(Graduation Project)* | Makes ordering and delivery easier for people in Gaza, where transport and roads are very difficult. | In progress |
 
 ## Tech Stack
