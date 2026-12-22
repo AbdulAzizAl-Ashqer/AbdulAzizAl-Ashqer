@@ -11,7 +11,7 @@
 ## 👨‍💻 About Me
 
 - 🎓 Final-semester **Computer Science** student at **Al-Azhar University – Gaza** (Faculty of Engineering & IT).
-- 📱 I specialize in building **mobile apps with Flutter, Dart and Firebase**.
+- 📱 I specialize in building **mobile apps with Flutter and Dart**, backed by **Firebase** or **Supabase**.
 - 🤝 Field volunteer in displacement camps in Gaza — I see every day how much people need simple, practical tools.
 - 🎯 My goal: build technology that serves **displaced communities** and help **rebuild Gaza**.
 
@@ -20,6 +20,7 @@
 | Project | Description | Status |
 |---|---|---|
 | **[Zikra (ذِكرى)](https://github.com/AbdulAzizAl-Ashqer/zikra-app)** | A Muslim companion app: Quran, adhkar and prayer times. | ✅ [Published on Google Play](https://play.google.com/store/apps/details?id=com.abdulaziz.zikra) |
+| **[Souq (سوق)](https://github.com/AbdulAzizAl-Ashqer/souq)** | Full-stack Arabic e-commerce app: cart, Stripe Checkout, live order tracking and an admin dashboard. Flutter + Supabase (RLS, Edge Functions, Realtime). | ✅ Complete (test mode) |
 | **Delivery App for Gaza** *(Graduation Project)* | Makes ordering and delivery easier for people in Gaza, where transport and roads are very difficult. | 🔨 In progress |
 
 ## 🛠️ Tech Stack
@@ -29,6 +30,8 @@
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
 
 **Also experienced with**
 
@@ -40,7 +43,7 @@
 ## 🌱 Currently
 
 - 🔭 Working on my **graduation project** (delivery app for Gaza).
-- 📚 Deepening my Flutter skills: APIs, payments and publishing apps to the stores.
+- 📚 Deepening my backend skills: Postgres, row-level security, serverless functions and online payments.
 
 ## 🌍 Languages
 
