@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Abdalaziz Alashqar 👋</h1>
+<h1 align="center">Hi, I'm Abdalaziz Alashqar</h1>
 <h3 align="center">Flutter Developer · Computer Science Student · Gaza, Palestine</h3>
 
 <p align="center">
@@ -8,22 +8,22 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-- 🎓 Final-semester **Computer Science** student at **Al-Azhar University – Gaza** (Faculty of Engineering & IT).
-- 📱 I specialize in building **mobile apps with Flutter and Dart**, backed by **Firebase** or **Supabase**.
-- 🤝 Field volunteer in displacement camps in Gaza — I see every day how much people need simple, practical tools.
-- 🎯 My goal: build technology that serves **displaced communities** and help **rebuild Gaza**.
+- Final-semester **Computer Science** student at **Al-Azhar University – Gaza** (Faculty of Engineering & IT).
+- I specialize in building **mobile apps with Flutter and Dart**, backed by **Firebase** or **Supabase**.
+- Field volunteer in displacement camps in Gaza — I see every day how much people need simple, practical tools.
+- My goal: build technology that serves **displaced communities** and help **rebuild Gaza**.
 
-## 🚀 Projects
+## Projects
 
 | Project | Description | Status |
 |---|---|---|
-| **[Zikra (ذِكرى)](https://github.com/AbdulAzizAl-Ashqer/zikra-app)** | A Muslim companion app: Quran, adhkar and prayer times. | ✅ [Published on Google Play](https://play.google.com/store/apps/details?id=com.abdulaziz.zikra) |
-| **[Souq (سوق)](https://github.com/AbdulAzizAl-Ashqer/souq)** | Full-stack Arabic e-commerce app: cart, Stripe Checkout, live order tracking and an admin dashboard. Flutter + Supabase (RLS, Edge Functions, Realtime). | ✅ Complete (test mode) |
-| **Delivery App for Gaza** *(Graduation Project)* | Makes ordering and delivery easier for people in Gaza, where transport and roads are very difficult. | 🔨 In progress |
+| **[Zikra (ذِكرى)](https://github.com/AbdulAzizAl-Ashqer/zikra-app)** | A Muslim companion app: Quran, adhkar and prayer times. | [Live on Google Play](https://play.google.com/store/apps/details?id=com.abdulaziz.zikra) |
+| **[Souq (سوق)](https://github.com/AbdulAzizAl-Ashqer/souq)** | Full-stack Arabic e-commerce app: cart, Stripe Checkout, live order tracking and an admin dashboard. Flutter + Supabase (RLS, Edge Functions, Realtime). | Complete (test mode) |
+| **Delivery App for Gaza** *(Graduation Project)* | Makes ordering and delivery easier for people in Gaza, where transport and roads are very difficult. | In progress |
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Main skills**
 
@@ -40,12 +40,12 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 🌱 Currently
+## Currently
 
-- 🔭 Working on my **graduation project** (delivery app for Gaza).
-- 📚 Deepening my backend skills: Postgres, row-level security, serverless functions and online payments.
+- Working on my **graduation project** (delivery app for Gaza).
+- Deepening my backend skills: Postgres, row-level security, serverless functions and online payments.
 
-## 🌍 Languages
+## Languages
 
 Arabic (native) · English
 
